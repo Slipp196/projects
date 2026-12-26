@@ -1,0 +1,6 @@
+{
+  "name": "slipp",
+  "description": "Интерактивная страница slipp с чёрной шёлковой WebGL-тканью, островком профиля и плейлистом с SoundCloud 916отрывок.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
